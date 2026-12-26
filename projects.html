@@ -3,281 +3,172 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects — Harshil Mayani</title>
-  <meta name="description" content="All work and personal projects contributed to by Harshil Mayani (hrsl73)." />
+  <title>Projects by Harshil Mayani</title>
+  <meta name="description" content="What Harshil Mayani built on E Building, NR Scholar and E-Connect, plus his personal projects." />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Projects by Harshil Mayani" />
+  <meta property="og:description" content="Work on E Building, NR Scholar and E-Connect, plus personal projects." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <nav class="nav container">
-      <a href="index.html" class="brand">
-        <span class="brand-dot"></span>
-        <span>hrsl73</span>
-      </a>
-      <div class="nav-links">
-        <a href="index.html#work">Work</a>
-        <a href="projects.html" class="active">Projects</a>
-        <a href="index.html#stack">Stack</a>
-        <a href="https://github.com/hrsl73" target="_blank" rel="noreferrer" class="nav-cta">GitHub ↗</a>
-      </div>
+  <header class="site-header container">
+    <a href="index.html" class="brand">Harshil Mayani</a>
+    <nav aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="https://github.com/hrsl73" target="_blank" rel="noreferrer">GitHub</a>
     </nav>
   </header>
 
-  <main>
-    <section class="page-hero container">
-      <span class="section-kicker">All Contributions</span>
+  <main id="main">
+    <section class="page-intro container">
       <h1>Projects</h1>
-      <p class="section-desc">
-        A complete overview of the work platforms and personal tools I've contributed to—what each project does and my specific role in building it.
-      </p>
+      <p class="lede">What each one does, and the parts I built.</p>
     </section>
 
-    <!-- Work Projects -->
     <section class="section container">
-      <div class="section-header">
-        <span class="section-kicker">Work</span>
-        <h2>Production Platforms</h2>
-      </div>
+      <h2 class="group-title">Work at N R Crew</h2>
 
-      <div class="detail-list">
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Work · Full-Stack, Mobile &amp; macOS</span>
-              <h3>E Building</h3>
-            </div>
-            <span class="detail-repos">5 repositories</span>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                A comprehensive society management platform spanning resident/vendor portals, society admin dashboards,
-                a Flutter mobile app, and internal HR/attendance tooling.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Engineered real-time vendor booking &amp; live tracking with Socket.io, Google Directions ETA, APNs Live Activities, and iOS Dynamic Island.</li>
-                <li>Built the WhatsApp OTP 15s automatic delivery timeout &amp; SMS fallback sweeper, plus N2–N9 society legal agreement onboarding.</li>
-                <li>Optimized My Bills into a single paginated endpoint, automated monthly maintenance collection, and isolated <code>dev</code>/<code>prod</code> auth cookies.</li>
-                <li>Configured multi-flavor Android/iOS releases, store-driven update gates, and built the native macOS HRMS Menu Bar App (CoreLocation geofencing + auto-updater).</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>Node.js</span>
-            <span>Express.js</span>
-            <span>React</span>
-            <span>TypeScript</span>
-            <span>Flutter</span>
-            <span>MongoDB</span>
-            <span>Socket.io</span>
-            <span>Swift</span>
-          </div>
-        </article>
+      <article class="project" id="e-building">
+        <header>
+          <h3>E Building</h3>
+          <p>A platform for running housing societies, with apps for residents, vendors, administrators and staff.</p>
+          <p class="tech">Node.js, Express, MongoDB, Socket.io, React, TypeScript, Flutter, Kotlin, Swift</p>
+          <a href="https://ebuilding.in" target="_blank" rel="noreferrer" class="text-link">Visit ebuilding.in</a>
+        </header>
+        <div class="project-body">
+          <h4>Live vendor tracking</h4>
+          <p>I built booking status updates on the backend, the tracking screens on the web, and Live Activities in the iOS app. Positions update over sockets, arrival times come from Google Directions, and push notifications keep the lock screen and Dynamic Island current. Booking works in English, Hindi and Gujarati.</p>
+          <h4>Login codes with a fallback</h4>
+          <p>Codes go out on WhatsApp first. If delivery isn't confirmed within 15 seconds, a background job sends the code by SMS.</p>
+          <h4>Polls in community chat</h4>
+          <p>I rebuilt polling and voting inside the chat, from the database layer to the React screens. Residents are notified when a poll changes, and only administrators can see who voted.</p>
+          <h4>Audit trail</h4>
+          <p>Transactions, billing updates and changes to a society's settings are logged. I also built the admin screens that show them in order, grouped by date.</p>
+          <h4>Staff onboarding</h4>
+          <p>A backend service that takes new staff through registration, document uploads and verification.</p>
+          <h4>Native features in the mobile app</h4>
+          <p>The Flutter app wraps the React web app, so I built the bridge between them. It covers incoming calls through iOS CallKit, UPI payments, deep links, push notifications, device permissions and custom Kotlin plugins on Android.</p>
+          <h4>Quiet web updates</h4>
+          <p>The web app picks up new versions as people move between pages, with no prompt and no interrupted session.</p>
+          <h4>Attendance app for macOS</h4>
+          <p>A native menu bar app that checks location against a 40 metre radius, shows live status and installs its own updates. Releases are automated with GitHub Actions and Vercel.</p>
+          <h4>App Store and Google Play releases</h4>
+          <p>I manage the releases of the mobile app on both stores, and set up its separate development and production builds. Administrators can control the app version policy, and people can update without being logged out.</p>
+        </div>
+      </article>
 
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Work · Multi-Service Architecture</span>
-              <h3>E-Connect</h3>
-            </div>
-            <span class="detail-repos">5 repositories</span>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                A multi-service platform composed of backend APIs, web frontend, admin portal, mobile app, and AI services.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Initialized and upgraded the starter architecture across all 5 repositories (<code>backend</code>, <code>frontend</code>, <code>admin</code>, <code>mobile</code>, <code>ai-services</code>).</li>
-                <li>Standardized AI-assisted engineering workflows with unified agent rules, skills, and sync scripts across the multi-repo setup.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>Multi-Repo</span>
-            <span>Architecture Setup</span>
-            <span>AI Tooling</span>
-          </div>
-        </article>
+      <article class="project" id="nr-scholar">
+        <header>
+          <h3>NR Scholar</h3>
+          <p>An education platform with a backend service and a mobile app for Android and iOS.</p>
+          <p class="tech">Expo, Node.js, Firebase Cloud Messaging</p>
+        </header>
+        <div class="project-body">
+          <h4>Push notifications</h4>
+          <p>I set up Firebase and Expo notifications on both platforms, and made the backend's Firebase credentials configurable per environment.</p>
+          <h4>Builds and navigation</h4>
+          <p>I separated development and production builds. I also fixed navigation inside the app's web views, so Android's back button and the iOS swipe gesture go back a page.</p>
+        </div>
+      </article>
 
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Work · Mobile &amp; Backend</span>
-              <h3>NR Scholar</h3>
-            </div>
-            <span class="detail-repos">2 repositories</span>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                An educational platform with a backend service and cross-platform mobile application.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Configured Firebase Cloud Messaging (FCM) and Expo push notifications for Android and iOS, plus <code>FIREBASE_SERVICE_ACCOUNT_BASE64</code> backend initialization.</li>
-                <li>Set up <code>dev</code> and <code>prod</code> mobile build flavors with <code>.env</code> configuration and fixed Android hardware back &amp; iOS swipe-back navigation in WebView.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>Expo</span>
-            <span>FCM</span>
-            <span>Android / iOS</span>
-            <span>Node.js</span>
-          </div>
-        </article>
-      </div>
+      <article class="project" id="e-connect">
+        <header>
+          <h3>E-Connect</h3>
+          <p>A platform made up of a backend, web app, admin panel, mobile app and AI services.</p>
+          <p class="tech">Project setup, AI coding tools</p>
+        </header>
+        <div class="project-body">
+          <h4>Foundations</h4>
+          <p>I set up and upgraded the starting structure for all five codebases.</p>
+          <h4>Shared AI tooling</h4>
+          <p>I added one set of agent rules and skills, with scripts that keep it in sync, so AI coding tools follow the same conventions in every codebase.</p>
+        </div>
+      </article>
     </section>
 
-    <!-- Personal Projects -->
     <section class="section container">
-      <div class="section-header">
-        <span class="section-kicker">Personal</span>
-        <h2>Tools, Automation &amp; Knowledge</h2>
-      </div>
+      <h2 class="group-title">Personal projects</h2>
 
-      <div class="detail-list">
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Personal · Automation</span>
-              <h3>Personal Jarvis (v1)</h3>
-            </div>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                An offline-resilient personal assistant connecting a MacBook Air (M1) and an Android phone for voice-driven automation.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Designed the decoupled architecture: lightweight VAD + quantized ONNX wake-word detection, intent parser, state engine, relay dispatcher, and macOS voice synthesis.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>Python</span>
-            <span>ONNX</span>
-            <span>macOS</span>
-            <span>Android</span>
-          </div>
-        </article>
+      <article class="project" id="isle">
+        <header>
+          <h3>Interactive Sign Language Education</h3>
+          <p>A learning platform that uses AI to recognise sign language gestures in real time.</p>
+          <p class="tech">React, Tailwind CSS</p>
+          <a href="https://github.com/hrsl73/ISLE" target="_blank" rel="noreferrer" class="text-link">ISLE on GitHub</a>
+        </header>
+        <div class="project-body">
+          <p>I built the frontend. It connects to the prediction API and shows learners their results as they come back, in a responsive layout that works across devices.</p>
+        </div>
+      </article>
 
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Personal · CLI Utility</span>
-              <h3>Spotify → Apple Music Importer</h3>
-            </div>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                A zero-dependency Python CLI tool that transfers Spotify playlists to Apple Music for free without third-party paywalls.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Built the end-to-end importer using browser session tokens, title cleaning, fuzzy iTunes catalog matching, and rate-limited batching.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>Python 3</span>
-            <span>REST APIs</span>
-            <span>Fuzzy Matching</span>
-          </div>
-        </article>
+      <article class="project" id="jarvis">
+        <header>
+          <h3>Personal Jarvis</h3>
+          <p>A voice assistant that connects a MacBook Air and an Android phone.</p>
+          <p class="tech">Python, ONNX, macOS, Android</p>
+        </header>
+        <div class="project-body">
+          <p>It detects speech and its wake word with a small model that runs on the device. A parser works out what was asked, a relay passes the command to the right device, and macOS speaks the reply. Each part is separate, and the assistant is designed to cope with losing its connection.</p>
+        </div>
+      </article>
 
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Personal · VS Code Extension</span>
-              <h3>Terminal Sound</h3>
-            </div>
-            <a href="https://github.com/hrsl73/terminal-sound" target="_blank" rel="noreferrer" class="project-link">GitHub ↗</a>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                A VS Code extension that plays audio cues when integrated terminal commands succeed or fail.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Built the extension using VS Code's Terminal Shell Integration API with cross-platform native audio playback (<code>afplay</code>, PowerShell, <code>paplay</code>/<code>aplay</code>) and zero runtime Node dependencies.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>TypeScript</span>
-            <span>VS Code API</span>
-            <span>Cross-Platform Audio</span>
-          </div>
-        </article>
+      <article class="project" id="playlist-importer">
+        <header>
+          <h3>Spotify to Apple Music importer</h3>
+          <p>A command-line tool that copies Spotify playlists into Apple Music for free.</p>
+          <p class="tech">Python, with no other dependencies</p>
+          <a href="https://github.com/hrsl73/music_playlist_transfer" target="_blank" rel="noreferrer" class="text-link">Playlist importer on GitHub</a>
+        </header>
+        <div class="project-body">
+          <p>Give it a playlist link, a list of song links or a CSV file, and it builds the playlist in your Apple Music library. Song titles often differ between the two services, so it cleans them up, scores each result on title and artist, and tries a second search if the first finds nothing.</p>
+          <p>Songs are added in batches. If a batch fails, it retries them one at a time, and it finishes with a list of any songs it couldn't find. It uses your existing Apple Music browser session, so there's no paid developer account to set up.</p>
+          <p>I ran it on my own 527 liked songs, and it identified 516 of them from their Spotify links.</p>
+        </div>
+      </article>
 
-        <article class="detail-card">
-          <div class="detail-header">
-            <div>
-              <span class="card-tag">Personal · Knowledge Base</span>
-              <h3>Learning Hub</h3>
-            </div>
-            <a href="https://github.com/hrsl73/Learning-hub" target="_blank" rel="noreferrer" class="project-link">GitHub ↗</a>
-          </div>
-          <div class="detail-columns">
-            <div class="detail-block">
-              <h4>What the project does</h4>
-              <p>
-                A searchable, VitePress-powered personal knowledge base compiling structured engineering notes.
-              </p>
-            </div>
-            <div class="detail-block">
-              <h4>My part in it</h4>
-              <ul>
-                <li>Authored and organized deep-dive notes on databases, distributed systems, real-time networking, operating systems, Dart/mobile, and developer tooling.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tech-pills">
-            <span>VitePress</span>
-            <span>Databases</span>
-            <span>Distributed Systems</span>
-            <span>Networking</span>
-          </div>
-        </article>
-      </div>
+      <article class="project" id="terminal-sound">
+        <header>
+          <h3>Terminal Sound</h3>
+          <p>A VS Code extension that lets you hear whether a command worked.</p>
+          <p class="tech">TypeScript, VS Code API</p>
+          <a href="https://github.com/hrsl73/terminal-sound" target="_blank" rel="noreferrer" class="text-link">Terminal Sound on GitHub</a>
+        </header>
+        <div class="project-body">
+          <p>Start a long build, look away, and listen for the result. It uses VS Code's own shell integration to see how a command ended, then plays the sound through the audio player already on macOS, Windows or Linux. It needs no extra packages at runtime.</p>
+        </div>
+      </article>
+
+      <article class="project" id="learning-hub">
+        <header>
+          <h3>Learning Hub</h3>
+          <p>A searchable site for my engineering notes.</p>
+          <p class="tech">VitePress</p>
+          <a href="https://github.com/hrsl73/Learning-hub" target="_blank" rel="noreferrer" class="text-link">Learning Hub on GitHub</a>
+        </header>
+        <div class="project-body">
+          <p>I write up what I learn so I can find it again. The notes cover databases, distributed systems, real-time networking, operating systems, Dart and mobile development, and developer tools.</p>
+        </div>
+      </article>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <p>Built by <strong>Harshil Mayani</strong> (<a href="https://github.com/hrsl73" target="_blank" rel="noreferrer">@hrsl73</a>)</p>
-    <p class="footer-note">Focused on automation, real-time systems &amp; clean engineering.</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Have an interesting engineering problem? I'd like to hear about it.</p>
+      <ul class="contact">
+        <li><a href="mailto:harshilmayani108@gmail.com">harshilmayani108@gmail.com</a></li>
+        <li><a href="resume/Harshil-Mayani-Resume.pdf">Resume</a></li>
+        <li><a href="https://github.com/hrsl73" target="_blank" rel="noreferrer">GitHub</a></li>
+      </ul>
+    </div>
   </footer>
-
-  <script src="script.js?v=2"></script>
 </body>
 </html>

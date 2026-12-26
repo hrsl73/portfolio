@@ -3,280 +3,209 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harshil Mayani — Software Developer</title>
-  <meta name="description" content="Portfolio of Harshil Mayani (hrsl73) — Software Developer building automation workflows, real-time networking systems, and full-stack/mobile products." />
+  <title>Harshil Mayani, Software Engineer</title>
+  <meta name="description" content="Harshil Mayani is a software engineer working across backend, web and mobile: live tracking, app releases, login delivery and native macOS tools." />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Harshil Mayani, Software Engineer" />
+  <meta property="og:description" content="Backend, web and mobile engineering: live tracking, app releases, login delivery and native macOS tools." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <nav class="nav container">
-      <a href="#" class="brand">
-        <span class="brand-dot"></span>
-        <span>hrsl73</span>
-      </a>
-      <div class="nav-links">
-        <a href="#work">Work</a>
-        <a href="projects.html">Projects</a>
-        <a href="#stack">Stack</a>
-        <a href="https://github.com/hrsl73" target="_blank" rel="noreferrer" class="nav-cta">GitHub ↗</a>
-      </div>
+  <header class="site-header container">
+    <a href="index.html" class="brand">Harshil Mayani</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="projects.html">Projects</a>
+      <a href="https://github.com/hrsl73" target="_blank" rel="noreferrer">GitHub</a>
     </nav>
   </header>
 
-  <main>
-    <!-- Hero -->
+  <main id="main">
     <section class="hero container">
-      <div class="hero-badge">
-        <span class="pulse"></span>
-        Available for interesting engineering problems
+      <div class="hero-copy">
+        <h1>I build apps that keep up with the real world.</h1>
+        <p class="lede">
+          I'm Harshil, a software engineer working across backend, web and mobile. I've built live vendor
+          tracking, login codes that arrive when WhatsApp doesn't deliver, and a Mac app that knows when
+          you've reached the office.
+        </p>
+        <div class="actions">
+          <a href="#work" class="btn btn-primary">See my work</a>
+          <a href="resume/Harshil-Mayani-Resume.pdf" class="btn">View resume</a>
+        </div>
       </div>
-      <h1>Harshil Mayani</h1>
-      <p class="hero-subtitle">
-        Software developer focused on <strong>automation workflows</strong>,
-        <strong>real-time networking systems</strong>, and <strong>backend &amp; mobile engineering</strong>.
-      </p>
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">Explore My Work</a>
-        <a href="https://github.com/hrsl73" target="_blank" rel="noreferrer" class="btn btn-secondary">github.com/hrsl73</a>
-      </div>
+
+      <figure class="tracker" id="tracker">
+        <div class="tracker-screen">
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <g class="map-blocks">
+              <rect x="-20" y="-20" width="136" height="104" rx="6" />
+              <rect x="144" y="-20" width="92" height="86" rx="6" />
+              <rect x="264" y="-20" width="160" height="86" rx="6" />
+              <rect x="-20" y="112" width="136" height="124" rx="6" />
+              <rect x="144" y="94" width="92" height="62" rx="6" class="map-park" />
+              <rect x="264" y="94" width="160" height="62" rx="6" />
+              <rect x="144" y="184" width="92" height="136" rx="6" />
+              <rect x="264" y="184" width="160" height="136" rx="6" />
+              <rect x="-20" y="264" width="136" height="60" rx="6" />
+            </g>
+            <path class="route-base" d="M36 250 H118 Q130 250 130 238 V182 Q130 170 142 170 H238 Q250 170 250 158 V92 Q250 80 262 80 H348" />
+            <path class="route-done" id="route" pathLength="100" stroke-dasharray="55 100" d="M36 250 H118 Q130 250 130 238 V182 Q130 170 142 170 H238 Q250 170 250 158 V92 Q250 80 262 80 H348" />
+            <circle class="route-end" cx="348" cy="80" r="8" />
+            <g id="vehicle" transform="translate(231.6 170)">
+              <circle class="vehicle-halo" r="17" />
+              <circle class="vehicle-dot" r="9" />
+            </g>
+          </svg>
+          <div class="activity">
+            <div>
+              <strong id="tracker-status">Plumber on the way</strong>
+              <span>Kitchen tap repair</span>
+            </div>
+            <span class="eta" id="tracker-eta">4 min</span>
+          </div>
+        </div>
+        <figcaption>
+          <span>A small demo of the vendor tracking I built for E Building.</span>
+          <button type="button" id="tracker-replay" hidden>Replay</button>
+        </figcaption>
+      </figure>
     </section>
 
-    <!-- Career Journey Timeline: N R Crew -->
     <section id="work" class="section container">
-      <div class="section-header">
-        <span class="section-kicker">Career Journey</span>
-        <h2>N R Crew</h2>
-        <p class="section-desc">
-          Where I started my journey — contributing as a <strong>Software Engineer</strong> and
-          <strong>Forward Deploy Engineer</strong> across three production platforms.
+      <div class="section-head">
+        <h2>Work at N R Crew</h2>
+        <p>
+          I've been here since January 2026, as a software engineer and forward deployed engineer on three products.
         </p>
-        <div class="role-badges">
-          <span class="role-badge">Software Engineer</span>
-          <span class="role-badge">Forward Deploy Engineer</span>
-        </div>
       </div>
 
-      <div class="timeline-shell">
-        <div class="timeline-track" role="tablist" aria-label="N R Crew Project Timeline">
-          <button class="timeline-node active" role="tab" aria-selected="true" data-project="ebuilding">
-            <span class="node-dot"></span>
-            <span class="node-meta">01 · Core Platform</span>
-            <span class="node-title">E Building</span>
-          </button>
-          <button class="timeline-node" role="tab" aria-selected="false" data-project="nrscholar">
-            <span class="node-dot"></span>
-            <span class="node-meta">02 · EdTech Mobile</span>
-            <span class="node-title">NR Scholar</span>
-          </button>
-          <button class="timeline-node" role="tab" aria-selected="false" data-project="econnect">
-            <span class="node-dot"></span>
-            <span class="node-meta">03 · Multi-Service</span>
-            <span class="node-title">E-Connect</span>
-          </button>
-        </div>
-
-        <div class="timeline-panel" id="timeline-panel">
-          <div class="timeline-panel-content active" data-panel="ebuilding">
-            <div class="panel-top">
-              <div>
-                <span class="card-tag">Software Engineer &amp; Forward Deploy Engineer</span>
-                <h3>E Building — Society Management Platform</h3>
-              </div>
-              <a href="projects.html" class="project-link">Full breakdown ↗</a>
-            </div>
-            <p class="panel-summary">
-              Owned end-to-end feature delivery across backend, web, admin, Flutter mobile, and native macOS tooling—bridging
-              core engineering with fast, reliable production deployments.
-            </p>
-            <ul class="panel-list">
-              <li>Engineered real-time vendor booking &amp; live tracking with Socket.io, Google Directions ETA, APNs Live Activities, and iOS Dynamic Island.</li>
-              <li>Built WhatsApp OTP 15s automatic delivery timeout &amp; SMS fallback sweeper, plus N2–N9 society legal agreement onboarding.</li>
-              <li>Optimized My Bills into a single paginated endpoint, automated monthly maintenance collection, and isolated <code>dev</code>/<code>prod</code> auth cookies.</li>
-              <li>Configured multi-flavor Android/iOS releases, store-driven update gates, and built the native macOS HRMS Menu Bar App.</li>
-            </ul>
+      <article class="feature">
+        <header class="feature-head">
+          <h3>E Building</h3>
+          <p>
+            Residents use it to pay bills and book repairs, vendors use it to take jobs, and housing societies
+            run on it day to day. I worked on the backend, the web app, the admin panel, the Flutter app and a
+            Mac companion app.
+          </p>
+          <a href="projects.html#e-building" class="text-link">Everything I built for E Building</a>
+          <a href="https://ebuilding.in" target="_blank" rel="noreferrer" class="text-link">Visit ebuilding.in</a>
+        </header>
+        <div class="feature-grid">
+          <div>
+            <h4>Live vendor tracking</h4>
+            <p>Residents watch a booked vendor approach in the app, on the iPhone lock screen and in the Dynamic Island.</p>
           </div>
-
-          <div class="timeline-panel-content" data-panel="nrscholar">
-            <div class="panel-top">
-              <div>
-                <span class="card-tag">Software Engineer &amp; Forward Deploy Engineer</span>
-                <h3>NR Scholar — Education Platform</h3>
-              </div>
-              <a href="projects.html" class="project-link">Full breakdown ↗</a>
-            </div>
-            <p class="panel-summary">
-              Handled mobile push infrastructure, environment-isolated release flavors, and native WebView UX polish
-              across backend and mobile repositories.
-            </p>
-            <ul class="panel-list">
-              <li>Configured Firebase Cloud Messaging (FCM) and Expo push notifications for Android and iOS.</li>
-              <li>Added <code>FIREBASE_SERVICE_ACCOUNT_BASE64</code> support for flexible backend FCM initialization.</li>
-              <li>Set up <code>dev</code> and <code>prod</code> mobile build flavors with <code>.env</code> config and fixed Android hardware back &amp; iOS swipe-back navigation in WebView.</li>
-            </ul>
+          <div>
+            <h4>Login codes that arrive</h4>
+            <p>If WhatsApp hasn't delivered a code within 15 seconds, the backend sends it by SMS instead.</p>
           </div>
-
-          <div class="timeline-panel-content" data-panel="econnect">
-            <div class="panel-top">
-              <div>
-                <span class="card-tag">Software Engineer &amp; Forward Deploy Engineer</span>
-                <h3>E-Connect — Multi-Service Platform</h3>
-              </div>
-              <a href="projects.html" class="project-link">Full breakdown ↗</a>
-            </div>
-            <p class="panel-summary">
-              Established the multi-repository foundation and standardized AI-assisted engineering workflows across 5 services.
-            </p>
-            <ul class="panel-list">
-              <li>Initialized and upgraded the starter architecture across <code>backend</code>, <code>frontend</code>, <code>admin</code>, <code>mobile</code>, and <code>ai-services</code>.</li>
-              <li>Added unified agent rules, skills, and sync scripts across all 5 repositories for consistent multi-repo development.</li>
-            </ul>
+          <div>
+            <h4>App Store and Google Play releases</h4>
+            <p>I manage releases of the mobile app on both stores, with separate builds for development and production.</p>
+          </div>
+          <div>
+            <h4>Attendance from the menu bar</h4>
+            <p>A native macOS app that checks whether staff are within 40 metres of the office, and keeps itself up to date.</p>
+          </div>
+          <div>
+            <h4>Polls in community chat</h4>
+            <p>Neighbours vote inside the conversation and get notified as polls change. Only administrators can see who voted.</p>
+          </div>
+          <div>
+            <h4>A clear audit trail</h4>
+            <p>Payments, billing updates and settings changes are logged, so administrators can see what happened and when.</p>
           </div>
         </div>
+      </article>
+
+      <div class="pair">
+        <article>
+          <h3>NR Scholar</h3>
+          <p>
+            An education platform with a mobile app. I set up push notifications on Android and iOS, split
+            development and production builds, and made the back button and swipe gesture behave as people expect.
+          </p>
+          <a href="projects.html#nr-scholar" class="text-link">More on NR Scholar</a>
+        </article>
+        <article>
+          <h3>E-Connect</h3>
+          <p>
+            A new platform made up of five codebases. I set up the starting structure for each one, plus shared
+            rules and scripts so AI coding tools work the same way in all of them.
+          </p>
+          <a href="projects.html#e-connect" class="text-link">More on E-Connect</a>
+        </article>
       </div>
     </section>
 
-    <!-- Personal Projects -->
     <section id="projects" class="section container">
-      <div class="section-header">
-        <span class="section-kicker">Selected Projects</span>
-        <h2>Things I've Built</h2>
-        <p class="section-desc">
-          Personal tools, developer utilities, and automation systems built to solve real everyday problems.
-        </p>
+      <div class="section-head">
+        <h2>Personal projects</h2>
+        <p>Tools, experiments and notes from outside work.</p>
       </div>
 
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-type">Automation · Mac + Android</span>
-          </div>
-          <h3>Personal Jarvis (v1)</h3>
-          <p>
-            Offline-resilient personal assistant connecting MacBook Air (M1) and Android. Uses lightweight VAD and
-            quantized ONNX wake-word detection, a decoupled intent parser, relay dispatcher, and macOS voice synthesis.
-          </p>
-          <div class="tech-pills">
-            <span>Python</span>
-            <span>ONNX</span>
-            <span>Android</span>
-            <span>macOS</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-type">CLI Utility · Zero-Dependency</span>
-          </div>
-          <h3>Spotify → Apple Music Importer</h3>
-          <p>
-            Lightweight, zero-dependency Python CLI tool to transfer Spotify playlists to Apple Music for free using
-            browser session tokens, fuzzy iTunes catalog matching, and rate-limited batching.
-          </p>
-          <div class="tech-pills">
-            <span>Python 3</span>
-            <span>REST APIs</span>
-            <span>Fuzzy Matching</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-type">VS Code Extension</span>
-            <a href="https://github.com/hrsl73/terminal-sound" target="_blank" rel="noreferrer" class="project-link">GitHub ↗</a>
-          </div>
-          <h3>Terminal Sound</h3>
-          <p>
-            VS Code extension using the native Terminal Shell Integration API to play cross-platform success and failure
-            audio cues when commands exit, with zero runtime Node dependencies.
-          </p>
-          <div class="tech-pills">
-            <span>TypeScript</span>
-            <span>VS Code API</span>
-            <span>Cross-Platform Audio</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-type">Knowledge Base · VitePress</span>
-            <a href="https://github.com/hrsl73/Learning-hub" target="_blank" rel="noreferrer" class="project-link">GitHub ↗</a>
-          </div>
-          <h3>Learning Hub</h3>
-          <p>
-            Personal, searchable knowledge base compiling structured engineering notes on databases, distributed systems,
-            real-time networking, operating systems, Dart/mobile, and developer tooling.
-          </p>
-          <div class="tech-pills">
-            <span>VitePress</span>
-            <span>Databases</span>
-            <span>Networking</span>
-            <span>Distributed Systems</span>
-          </div>
-        </article>
-      </div>
+      <ul class="rows">
+        <li>
+          <h3><a href="projects.html#isle">Interactive Sign Language Education</a></h3>
+          <p>The web interface for a learning platform that uses AI to recognise sign language gestures in real time.</p>
+          <span>React, Tailwind CSS</span>
+        </li>
+        <li>
+          <h3><a href="projects.html#jarvis">Personal Jarvis</a></h3>
+          <p>A voice assistant that links my MacBook and Android phone, and listens for its wake word on the device.</p>
+          <span>Python, ONNX</span>
+        </li>
+        <li>
+          <h3><a href="projects.html#playlist-importer">Spotify to Apple Music importer</a></h3>
+          <p>Copies playlists across for free from the command line, even when song titles don't match exactly.</p>
+          <span>Python</span>
+        </li>
+        <li>
+          <h3><a href="projects.html#terminal-sound">Terminal Sound</a></h3>
+          <p>A VS Code extension that plays one sound when a command succeeds and another when it fails.</p>
+          <span>TypeScript</span>
+        </li>
+        <li>
+          <h3><a href="projects.html#learning-hub">Learning Hub</a></h3>
+          <p>My searchable engineering notes, from databases and networking to operating systems and Dart.</p>
+          <span>VitePress</span>
+        </li>
+      </ul>
     </section>
 
-    <!-- Tech Stack -->
     <section id="stack" class="section container">
-      <div class="section-header">
-        <span class="section-kicker">Toolbox</span>
-        <h2>Tech Stack</h2>
+      <div class="section-head">
+        <h2>Skills and education</h2>
       </div>
-
-      <div class="stack-grid">
-        <div class="stack-group">
-          <h4>Languages</h4>
-          <div class="tech-pills">
-            <span>TypeScript</span>
-            <span>JavaScript</span>
-            <span>Python</span>
-            <span>Dart</span>
-            <span>Swift</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <h4>Backend &amp; Real-Time</h4>
-          <div class="tech-pills">
-            <span>Node.js</span>
-            <span>Express.js</span>
-            <span>Socket.io</span>
-            <span>WebSockets</span>
-            <span>MongoDB</span>
-            <span>PostgreSQL</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <h4>Frontend &amp; Mobile</h4>
-          <div class="tech-pills">
-            <span>React</span>
-            <span>Flutter</span>
-            <span>HTML5 / CSS3</span>
-            <span>iOS Live Activities</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <h4>Tools &amp; Infra</h4>
-          <div class="tech-pills">
-            <span>Git</span>
-            <span>GitHub Actions</span>
-            <span>Vercel</span>
-            <span>VS Code</span>
-          </div>
-        </div>
-      </div>
+      <dl class="stack">
+        <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Dart, Swift, Java, Kotlin</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, Express, Socket.io, MongoDB, PostgreSQL</dd></div>
+        <div><dt>Web and mobile</dt><dd>React, Tailwind CSS, progressive web apps, Flutter, Expo</dd></div>
+        <div><dt>Shipping</dt><dd>Google Play, App Store, Git, GitHub Actions, Vercel, Firebase Cloud Messaging</dd></div>
+        <div><dt>Education</dt><dd>Bachelor's degree in Information Technology, 2026<br />Parul Institute of Engineering &amp; Technology, Vadodara</dd></div>
+      </dl>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <p>Built by <strong>Harshil Mayani</strong> (<a href="https://github.com/hrsl73" target="_blank" rel="noreferrer">@hrsl73</a>)</p>
-    <p class="footer-note">Focused on automation, real-time systems &amp; clean engineering.</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Have an interesting engineering problem? I'd like to hear about it.</p>
+      <ul class="contact">
+        <li><a href="mailto:harshilmayani108@gmail.com">harshilmayani108@gmail.com</a></li>
+        <li><a href="resume/Harshil-Mayani-Resume.pdf">Resume</a></li>
+        <li><a href="https://github.com/hrsl73" target="_blank" rel="noreferrer">GitHub</a></li>
+      </ul>
+    </div>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
